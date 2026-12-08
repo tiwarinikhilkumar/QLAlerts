@@ -1,0 +1,31 @@
+__pycache__/
+*.py[cod]
+.env
+.venv/
+venv/
+.vscode/
+
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Python environments
+venv/
+antenv/
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+
+# Deployment packages
+*.zip
+
+# Logs
+*.log
